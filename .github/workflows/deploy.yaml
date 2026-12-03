@@ -14,9 +14,9 @@ jobs:
       NODE_VERSION: "24"
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: pnpm/action-setup@v6.1.0
+      - uses: pnpm/action-setup@v6.1.1
       - name: Setup node
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: pnpm
@@ -35,7 +35,7 @@ jobs:
 
       - name: Generate Changelog
         id: changelog
-        uses: requarks/changelog-action@v1.10.3
+        uses: requarks/changelog-action@v1.11.0
         continue-on-error: true
         with:
           token: ${{ github.token }}
